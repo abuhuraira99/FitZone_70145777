@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Top wave from getwaves.io (SVG converted to a vector drawable) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="360dp"
+    android:height="80dp"
+    android:viewportWidth="1440"
+    android:viewportHeight="320">
+    <!-- light wave behind -->
+    <path
+        android:fillColor="@color/teal_300"
+        android:fillAlpha="0.55"
+        android:pathData="M0,192L60,213.3C120,235,240,277,360,288C480,299,600,277,720,256C840,235,960,213,1080,208C1200,203,1320,213,1380,218.7L1440,224L1440,0L1380,0C1320,0,1200,0,1080,0C960,0,840,0,720,0C600,0,480,0,360,0C240,0,120,0,60,0L0,0Z" />
+    <!-- main teal wave in front -->
+    <path
+        android:fillColor="@color/teal_700"
+        android:pathData="M0,96L60,122.7C120,149,240,203,360,229.3C480,256,600,256,720,245.3C840,235,960,213,1080,186.7C1200,160,1320,128,1380,112L1440,96L1440,0L1380,0C1320,0,1200,0,1080,0C960,0,840,0,720,0C600,0,480,0,360,0C240,0,120,0,60,0L0,0Z" />
+</vector>
