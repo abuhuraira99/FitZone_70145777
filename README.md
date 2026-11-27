@@ -42,7 +42,8 @@ Abu Huraira, SAP ID 70145777, Section S
 | Gradle | 9.4.1 |
 | compileSdk / targetSdk / minSdk | 36.1 / 36 / 24 |
 | AppCompat | 1.8.0 |
-| Material Components | 1.14.0 (Material 3 theme, `BottomNavigationView`, `BadgeDrawable`, `MaterialCardView`) |
+| Material Components | 1.14.0, Material Design 3 (`TextInputLayout`, `MaterialButton`, `MaterialCardView`, `Chip`, `BottomNavigationView`, `BadgeDrawable`) |
+| Typeface | Inter (SIL Open Font License), bundled in `res/font` |
 | Tests | JUnit 4.13.2 |
 
 The app has no database and no internet permission. The account lives only inside the intents that carry it from screen to screen, which is what the lab asks for.
@@ -218,9 +219,33 @@ Filter Logcat by `tag:FitZone`. This run signs in, presses Home, opens the app a
 
 ## Design notes
 
-The colours come from a sports-field teal (`#0F766E`) with an amber accent (`#F59E0B`), and every colour sits in `colors.xml`. The two waves are getwaves.io SVG paths converted to vector drawables, each with a light wave behind a darker one, and they are stretched across the screen with `scaleType="fitXY"`. The logo, the adaptive launcher icon and the three banner pictures are vector drawables too, so they stay sharp on every screen density. The launcher icon also has PNG versions in every `mipmap` folder for Android 7.
+FitZone is meant to feel like the members' card of a sports club, so the look is built from three things: a deep night emerald (`#041C18` to `#0F5C4D`), a gold accent (`#D4A64A`) and the line markings of a playing field. The splash puts the logo inside the centre circle of a pitch, every tab header carries a corner of the halfway line, and the dark cards have gold stripes like a club pass. All colours live in `colors.xml`.
 
-The Splash, Sign In and Sign Up screens draw behind the status bar, so the teal wave fills it. Their `ScrollView` uses `fitsSystemWindows`, which keeps the form clear of the status bar and lets it scroll above the keyboard.
+### Material Design 3
+
+The theme extends `Theme.Material3.Light.NoActionBar` and fills in the M3 colour roles (primary, secondary, containers, surfaces, outline), so every component picks up the brand colours by itself.
+
+| M3 component | Where |
+|---|---|
+| Outlined text field (`TextInputLayout` + `TextInputEditText`) with floating label and leading icon | all fields on Sign In and Sign Up, plus a show/hide toggle on the Sign In password |
+| Filled button (`MaterialButton`) | Sign In and Sign Up |
+| Elevated card (`MaterialCardView`) | the form card, the Home banner, the facilities card, the member card |
+| Outlined card | the four numbered facility tiles on Home |
+| Assist chip (`Chip`) | the facility count and the MEMBER label |
+| Navigation bar with active indicator and badge | the bottom tabs |
+| Type scale roles (`textAppearanceHeadlineMedium`, `BodyLarge`, `LabelMedium` and others) | all text |
+
+The redesign only touched XML. `TextInputEditText` is still an `EditText`, `MaterialButton` is still a `Button` and `Chip` is still a `TextView`, so the Java code and its `findViewById` calls stayed exactly the same, and `setError()` still marks the wrong fields. The badge colour comes from a small theme overlay on the navigation bar rather than from code.
+
+### Type
+
+Everything is set in Inter, the open typeface closest to the system fonts on Apple devices. Headlines are bold with slightly tight letter spacing and use sentence case. Buttons are semibold at 17sp. Small gold labels above titles use wide letter spacing.
+
+### Drawables
+
+The two waves are getwaves.io SVG paths converted to vector drawables. Each one has three layers: a soft emerald wave behind, a dark gradient wave in front and a thin gold line along its edge. They are stretched across the screen with `scaleType="fitXY"`. The logo, the field markings, the adaptive launcher icon and the three banner pictures are vector drawables too, so they stay sharp on every screen density. The launcher icon also has PNG versions in every `mipmap` folder for Android 7.
+
+The Splash, Sign In and Sign Up screens draw behind the status bar, so the dark wave fills it. Their `ScrollView` uses `fitsSystemWindows`, which keeps the form clear of the status bar and lets it scroll above the keyboard.
 
 ## Running the project
 
@@ -259,7 +284,9 @@ FitZone_70145777/
 │       │   └── res/
 │       │       ├── layout/                 3 activity screens, main screen, 3 fragments
 │       │       ├── menu/bottom_nav_menu.xml
-│       │       ├── drawable/               waves, logo, banners, icons, backgrounds
+│       │       ├── drawable/               waves, logo, field markings, banners, icons, backgrounds
+│       │       ├── color/                  colour state lists for the tabs and text fields
+│       │       ├── font/                   Inter in four weights
 │       │       ├── mipmap-*/               launcher icon for every density
 │       │       ├── values/                 colors, strings, themes and widget styles
 │       │       └── values-v31/themes.xml   Android 12+ launch screen colour
