@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Border of the M3 text fields: emerald while typing, soft grey otherwise -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:color="@color/emerald_500" android:state_focused="true" />
+    <item android:color="@color/emerald_500" android:state_hovered="true" />
+    <item android:color="@color/outline" />
+</selector>

@@ -2,15 +2,16 @@
     <string name="app_name">FitZone</string>
 
     <!-- Splash -->
-    <string name="splash_title">UOL FitZone</string>
+    <string name="splash_title">FitZone</string>
     <string name="splash_tagline">Train · Swim · Play</string>
     <string name="splash_footer">UOL Sports Complex</string>
     <string name="logo_description">FitZone logo</string>
     <string name="wave_description">Decorative wave</string>
+    <string name="decoration_description">Decoration</string>
 
     <!-- Sign In -->
     <string name="signin_title">Welcome back</string>
-    <string name="signin_subtitle">Sign in to your FitZone account</string>
+    <string name="signin_subtitle">Sign in to your FitZone membership</string>
     <string name="hint_email">Email</string>
     <string name="hint_password">Password</string>
     <string name="btn_sign_in">Sign In</string>
@@ -18,7 +19,7 @@
 
     <!-- Sign Up -->
     <string name="signup_title">Create account</string>
-    <string name="signup_subtitle">Join the UOL Sports Complex</string>
+    <string name="signup_subtitle">Become a member of the UOL Sports Complex</string>
     <string name="hint_full_name">Full name</string>
     <string name="hint_sap_id">SAP ID (8 digits)</string>
     <string name="hint_confirm_password">Confirm password</string>
@@ -30,18 +31,37 @@
     <string name="nav_profile">Profile</string>
 
     <!-- Home -->
-    <string name="home_overline">UOL Sports Complex</string>
-    <string name="home_subtitle">Good to see you at FitZone today.</string>
+    <string name="home_overline">Good to see you</string>
+    <string name="home_subtitle">Train, swim and play at the UOL Sports Complex.</string>
     <string name="banner_description">Picture of the sports complex</string>
+    <string name="banner_label">Inside the complex</string>
     <string name="banner_hint">Tap the picture to see the next one</string>
+    <string name="explore_title">Explore the complex</string>
+    <string name="num_01">01</string>
+    <string name="num_02">02</string>
+    <string name="num_03">03</string>
+    <string name="num_04">04</string>
+    <string name="tile_gym">Gym</string>
+    <string name="tile_gym_sub">Strength and cardio</string>
+    <string name="tile_pool">Swimming Pool</string>
+    <string name="tile_pool_sub">Laps and lessons</string>
+    <string name="tile_cricket">Cricket Ground</string>
+    <string name="tile_cricket_sub">Nets and matches</string>
+    <string name="tile_squash">Squash Courts</string>
+    <string name="tile_squash_sub">Singles and doubles</string>
 
     <!-- Facilities -->
+    <string name="facilities_overline">What is open</string>
     <string name="facilities_title">Facilities</string>
+    <string name="facilities_list_label">All facilities</string>
     <string name="facilities_note">Every facility is open to registered members. Show your member ID at the reception.</string>
 
     <!-- Profile -->
+    <string name="profile_overline">Membership</string>
     <string name="profile_title">Profile</string>
+    <string name="profile_subtitle">Your FitZone member card</string>
+    <string name="profile_brand">FitZone</string>
+    <string name="profile_chip">Member</string>
     <string name="profile_member_id_label">Member ID</string>
     <string name="profile_note">Show this member ID at the reception so the staff know you are a registered member.</string>
-    <string name="profile_card_label">FitZone Member</string>
 </resources>

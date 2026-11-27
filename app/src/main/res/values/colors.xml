@@ -1,23 +1,31 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- FitZone brand: sports-field teal with an amber accent -->
-    <color name="teal_900">#134E4A</color>
-    <color name="teal_800">#115E59</color>
-    <color name="teal_700">#0F766E</color>
-    <color name="teal_500">#14B8A6</color>
-    <color name="teal_300">#5EEAD4</color>
-    <color name="teal_100">#CCFBF1</color>
-    <color name="amber">#F59E0B</color>
+    <!-- FitZone brand: deep night emerald with gold, like a members-only club -->
+    <color name="night_900">#041C18</color>
+    <color name="night_800">#072B25</color>
+    <color name="emerald_600">#0F5C4D</color>
+    <color name="emerald_500">#13806A</color>
+    <color name="emerald_100">#DDEFE9</color>
 
+    <color name="gold_600">#B8862F</color>
+    <color name="gold_500">#D4A64A</color>
+    <color name="gold_300">#EBCB85</color>
+    <color name="gold_100">#F7EDD6</color>
+    <color name="gold_on_container">#3D2A05</color>
+    <color name="chip_fill">#1FD4A64A</color>
+
+    <!-- Light surfaces -->
     <color name="white">#FFFFFF</color>
-    <color name="canvas">#F4F7F7</color>
-    <color name="input_bg">#F3F6F6</color>
-    <color name="input_stroke">#DCE4E3</color>
+    <color name="canvas">#F5F4EF</color>
+    <color name="field_fill">#FAF9F5</color>
+    <color name="line">#E6E4DC</color>
+    <color name="outline">#C9CEC9</color>
 
-    <color name="text_primary">#10201E</color>
-    <color name="text_secondary">#5B6B69</color>
-    <color name="text_hint">#8FA09E</color>
-    <color name="text_on_teal_muted">#B8EDE4</color>
+    <!-- Text -->
+    <color name="text_primary">#13201D</color>
+    <color name="text_secondary">#5E6B67</color>
+    <color name="text_on_dark">#F4EFE3</color>
+    <color name="text_on_dark_muted">#A9BDB6</color>
 
-    <color name="error">#DC2626</color>
+    <color name="error">#C2410C</color>
 </resources>

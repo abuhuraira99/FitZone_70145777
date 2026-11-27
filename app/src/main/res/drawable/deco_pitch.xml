@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Gold pitch markings behind the splash logo -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="360dp"
+    android:height="640dp"
+    android:viewportWidth="360"
+    android:viewportHeight="640">
+    <path
+        android:pathData="M24,40 H336 V600 H24 Z"
+        android:strokeAlpha="0.16"
+        android:strokeColor="#D4A64A"
+        android:strokeWidth="1.2" />
+    <path
+        android:pathData="M24,320 H336"
+        android:strokeAlpha="0.16"
+        android:strokeColor="#D4A64A"
+        android:strokeWidth="1.2" />
+    <path
+        android:pathData="M116,320 a64,64 0 1,0 128,0 a64,64 0 1,0 -128,0 z"
+        android:strokeAlpha="0.2"
+        android:strokeColor="#D4A64A"
+        android:strokeWidth="1.2" />
+    <path
+        android:fillAlpha="0.3"
+        android:fillColor="#D4A64A"
+        android:pathData="M177,320 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0 z" />
+    <path
+        android:pathData="M96,40 V128 H264 V40 M96,600 V512 H264 V600"
+        android:strokeAlpha="0.14"
+        android:strokeColor="#D4A64A"
+        android:strokeWidth="1.2" />
+    <path
+        android:pathData="M140,40 V72 H220 V40 M140,600 V568 H220 V600"
+        android:strokeAlpha="0.12"
+        android:strokeColor="#D4A64A"
+        android:strokeWidth="1.2" />
+    <path
+        android:pathData="M148,128 A40,40 0 0,0 212,128 M148,512 A40,40 0 0,1 212,512"
+        android:strokeAlpha="0.14"
+        android:strokeColor="#D4A64A"
+        android:strokeWidth="1.2" />
+    <path
+        android:pathData="M24,52 A12,12 0 0,0 36,40 M324,40 A12,12 0 0,0 336,52 M24,588 A12,12 0 0,1 36,600 M324,600 A12,12 0 0,1 336,588"
+        android:strokeAlpha="0.14"
+        android:strokeColor="#D4A64A"
+        android:strokeWidth="1.2" />
+</vector>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dark rounded card used for the facilities list -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="315"
+                android:endColor="#041C18"
+                android:startColor="#0B3D34" />
+            <corners android:radius="28dp" />
+        </shape>
+    </item>
+    <item
+        android:width="220dp"
+        android:height="220dp"
+        android:drawable="@drawable/deco_card_stripes"
+        android:gravity="bottom|end" />
+</layer-list>

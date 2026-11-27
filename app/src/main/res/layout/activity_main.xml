@@ -5,7 +5,7 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/white"
+    android:background="@color/night_900"
     android:fitsSystemWindows="true"
     android:orientation="vertical">
 
@@ -14,20 +14,22 @@
         android:id="@+id/fragmentContainer"
         android:layout_width="match_parent"
         android:layout_height="0dp"
-        android:layout_weight="1" />
+        android:layout_weight="1"
+        android:background="@color/canvas" />
 
-    <!-- Thin line between the content and the tabs -->
-    <View
-        android:layout_width="match_parent"
-        android:layout_height="1dp"
-        android:background="@color/input_stroke" />
-
+    <!-- Dark tab bar, gold for the open tab -->
     <com.google.android.material.bottomnavigation.BottomNavigationView
         android:id="@+id/bottomNav"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:background="@color/white"
+        android:background="@color/night_900"
+        android:theme="@style/ThemeOverlay.FitZone.NavBar"
         app:elevation="0dp"
+        app:itemActiveIndicatorStyle="@style/FitZone.NavIndicator"
+        app:itemIconTint="@color/nav_item"
+        app:itemTextAppearanceActive="@style/FitZone.NavLabel"
+        app:itemTextAppearanceInactive="@style/FitZone.NavLabel"
+        app:itemTextColor="@color/nav_item"
         app:labelVisibilityMode="labeled"
         app:menu="@menu/bottom_nav_menu" />
 

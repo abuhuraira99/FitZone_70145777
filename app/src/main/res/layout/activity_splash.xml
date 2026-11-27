@@ -5,48 +5,73 @@
     android:layout_height="match_parent"
     android:background="@drawable/bg_splash">
 
+    <!-- Gold pitch markings; the logo sits inside the centre circle -->
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:contentDescription="@string/decoration_description"
+        android:scaleType="centerCrop"
+        android:src="@drawable/deco_pitch" />
+
+    <ImageView
+        android:id="@+id/ivLogo"
+        android:layout_width="124dp"
+        android:layout_height="124dp"
+        android:layout_gravity="center"
+        android:contentDescription="@string/logo_description"
+        android:elevation="12dp"
+        android:src="@drawable/ic_fitzone_logo" />
+
+    <!-- Wordmark under the centre circle -->
     <LinearLayout
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_gravity="center"
+        android:layout_marginTop="200dp"
         android:gravity="center_horizontal"
         android:orientation="vertical">
 
-        <ImageView
-            android:id="@+id/ivLogo"
-            android:layout_width="150dp"
-            android:layout_height="150dp"
-            android:contentDescription="@string/logo_description"
-            android:src="@drawable/ic_fitzone_logo" />
-
         <TextView
             android:id="@+id/tvAppName"
+            style="@style/FitZone.Display"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:layout_marginTop="24dp"
             android:text="@string/splash_title"
-            android:textColor="@color/white"
-            android:textSize="34sp"
-            android:textStyle="bold" />
+            android:textColor="@color/text_on_dark"
+            android:textSize="50sp" />
 
         <TextView
+            style="@style/FitZone.Overline"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:layout_marginTop="6dp"
-            android:text="@string/splash_tagline"
-            android:textColor="@color/text_on_teal_muted"
-            android:textSize="16sp" />
+            android:layout_marginTop="10dp"
+            android:letterSpacing="0.32"
+            android:text="@string/splash_footer"
+            android:textSize="13sp" />
     </LinearLayout>
 
-    <TextView
+    <!-- Thin gold line and tagline at the bottom -->
+    <LinearLayout
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_gravity="bottom|center_horizontal"
-        android:layout_marginBottom="56dp"
-        android:letterSpacing="0.1"
-        android:text="@string/splash_footer"
-        android:textAllCaps="true"
-        android:textColor="@color/text_on_teal_muted"
-        android:textSize="12sp" />
+        android:layout_marginBottom="64dp"
+        android:gravity="center_horizontal"
+        android:orientation="vertical">
+
+        <View
+            android:layout_width="36dp"
+            android:layout_height="1dp"
+            android:background="@color/gold_500" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:letterSpacing="0.06"
+            android:text="@string/splash_tagline"
+            android:textColor="@color/text_on_dark_muted"
+            android:textSize="14sp" />
+    </LinearLayout>
 
 </FrameLayout>

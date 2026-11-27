@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Gold stripes in the corner of the dark cards -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="220dp"
+    android:height="220dp"
+    android:viewportWidth="220"
+    android:viewportHeight="220">
+    <path
+        android:fillAlpha="0.3"
+        android:fillColor="#D4A64A"
+        android:pathData="M96,220 L220,96 L220,110 L110,220 Z" />
+    <path
+        android:fillAlpha="0.2"
+        android:fillColor="#D4A64A"
+        android:pathData="M124,220 L220,124 L220,138 L138,220 Z" />
+    <path
+        android:fillAlpha="0.12"
+        android:fillColor="#D4A64A"
+        android:pathData="M152,220 L220,152 L220,166 L166,220 Z" />
+</vector>

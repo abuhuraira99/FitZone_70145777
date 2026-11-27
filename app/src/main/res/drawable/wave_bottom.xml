@@ -1,17 +1,28 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Bottom wave from getwaves.io (SVG converted to a vector drawable) -->
-<vector xmlns:android="http://schemas.android.com/apk/res/android"
+<!-- Bottom wave from getwaves.io (SVG converted to a vector drawable), in night emerald with a gold edge -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt"
     android:width="360dp"
     android:height="80dp"
     android:viewportWidth="1440"
     android:viewportHeight="320">
-    <!-- light wave behind -->
     <path
-        android:fillColor="@color/teal_300"
-        android:fillAlpha="0.55"
-        android:pathData="M0,128L80,149.3C160,171,320,213,480,208C640,203,800,149,960,122.7C1120,96,1280,96,1360,96L1440,96L1440,320L1360,320C1280,320,1120,320,960,320C800,320,640,320,480,320C320,320,160,320,80,320L0,320Z" />
-    <!-- main teal wave in front -->
+        android:fillColor="#13806A"
+        android:fillAlpha="0.30"
+        android:pathData="M0,128L80,149.3C160,171,320,213,480,208C640,203,800,149,960,122.7C1120,96,1280,96,1360,96L1440,96L1440,320L0,320Z" />
     <path
-        android:fillColor="@color/teal_700"
-        android:pathData="M0,224L48,208C96,192,192,160,288,165.3C384,171,480,213,576,224C672,235,768,213,864,192C960,171,1056,149,1152,154.7C1248,160,1344,192,1392,208L1440,224L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z" />
+        android:pathData="M0,224L48,208C96,192,192,160,288,165.3C384,171,480,213,576,224C672,235,768,213,864,192C960,171,1056,149,1152,154.7C1248,160,1344,192,1392,208L1440,224"
+        android:strokeWidth="5"
+        android:strokeAlpha="0.85"
+        android:strokeColor="#D4A64A" />
+    <path android:pathData="M0,224L48,208C96,192,192,160,288,165.3C384,171,480,213,576,224C672,235,768,213,864,192C960,171,1056,149,1152,154.7C1248,160,1344,192,1392,208L1440,224L1440,320L0,320Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="0" android:startY="160"
+                android:endX="0" android:endY="320">
+                <item android:offset="0" android:color="#0B3D34" />
+                <item android:offset="1" android:color="#041C18" />
+            </gradient>
+        </aapt:attr>
+    </path>
 </vector>

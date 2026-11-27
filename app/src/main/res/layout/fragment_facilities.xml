@@ -1,47 +1,112 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Task 6: Facilities tab. The list text is built in Java with a for-each loop. -->
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
-    android:layout_height="match_parent">
+    android:layout_height="match_parent"
+    android:background="@color/canvas"
+    android:fillViewport="true">
 
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:orientation="vertical"
-        android:padding="24dp">
+        android:paddingBottom="28dp">
 
-        <TextView
-            style="@style/FitZone.Title"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="@string/facilities_title" />
+        <!-- Dark header -->
+        <LinearLayout style="@style/FitZone.Hero">
 
-        <TextView
-            android:id="@+id/tvFacilityCount"
-            style="@style/FitZone.Subtitle"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="4dp" />
+            <TextView
+                style="@style/FitZone.Overline"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/facilities_overline" />
 
-        <!-- One facility per line -->
-        <TextView
-            android:id="@+id/tvFacilities"
+            <TextView
+                style="@style/FitZone.HeroTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="@string/facilities_title" />
+
+            <!-- M3 chip with the number of facilities -->
+            <com.google.android.material.chip.Chip
+                android:id="@+id/tvFacilityCount"
+                style="@style/FitZone.Chip"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                app:chipIcon="@drawable/ic_facilities" />
+        </LinearLayout>
+
+        <!-- M3 elevated card, dark inside, with one facility per line -->
+        <com.google.android.material.card.MaterialCardView
+            style="@style/FitZone.Card.Elevated"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="24dp"
-            android:background="@drawable/bg_card"
-            android:lineSpacingExtra="18dp"
-            android:padding="24dp"
-            android:textColor="@color/text_primary"
-            android:textSize="19sp" />
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="-64dp"
+            android:layout_marginEnd="20dp">
 
-        <TextView
-            style="@style/FitZone.Subtitle"
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_card_dark"
+                android:orientation="vertical"
+                android:padding="26dp">
+
+            <TextView
+                style="@style/FitZone.Overline"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/facilities_list_label" />
+
+            <View
+                android:layout_width="36dp"
+                android:layout_height="2dp"
+                android:layout_marginTop="12dp"
+                android:background="@color/gold_500" />
+
+            <TextView
+                android:id="@+id/tvFacilities"
+                style="@style/FitZone.Display"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="22dp"
+                android:lineSpacingExtra="18dp"
+                android:textColor="@color/text_on_dark"
+                android:textSize="22sp" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Gold note -->
+        <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="18dp"
-            android:text="@string/facilities_note"
-            android:textSize="14sp" />
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginEnd="20dp"
+            android:background="@drawable/bg_note"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:padding="18dp">
+
+            <ImageView
+                android:layout_width="26dp"
+                android:layout_height="26dp"
+                android:contentDescription="@string/profile_member_id_label"
+                android:src="@drawable/ic_badge"
+                app:tint="@color/gold_600" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="14dp"
+                android:layout_weight="1"
+                android:text="@string/facilities_note"
+                android:textColor="@color/text_primary"
+                android:textSize="14sp" />
+        </LinearLayout>
 
     </LinearLayout>
 </ScrollView>
