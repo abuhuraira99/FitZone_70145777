@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Task 6: Facilities tab. The list text is built in Java with a for-each loop. -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            style="@style/FitZone.Title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/facilities_title" />
+
+        <TextView
+            android:id="@+id/tvFacilityCount"
+            style="@style/FitZone.Subtitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp" />
+
+        <!-- One facility per line -->
+        <TextView
+            android:id="@+id/tvFacilities"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:background="@drawable/bg_card"
+            android:lineSpacingExtra="18dp"
+            android:padding="24dp"
+            android:textColor="@color/text_primary"
+            android:textSize="19sp" />
+
+        <TextView
+            style="@style/FitZone.Subtitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:text="@string/facilities_note"
+            android:textSize="14sp" />
+
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Banner 1: the FitZone gym -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="180dp"
+    android:viewportWidth="320"
+    android:viewportHeight="180">
+    <path
+        android:fillColor="#1E293B"
+        android:pathData="M0,0h320v180h-320z" />
+    <path
+        android:fillColor="#273449"
+        android:pathData="M0,0h320v24h-320z" />
+    <path
+        android:fillColor="#334155"
+        android:pathData="M0,138h320v42h-320z" />
+    <path
+        android:fillColor="#3B4A61"
+        android:pathData="M0,138h320v4h-320z" />
+    <path
+        android:fillColor="#0F172A"
+        android:pathData="M48,34 h224 a8,8 0 0 1 8,8 v46 a8,8 0 0 1 -8,8 h-224 a8,8 0 0 1 -8,-8 v-46 a8,8 0 0 1 8,-8 z" />
+    <path
+        android:pathData="M54,66 L112,66 L122,46 L134,86 L146,52 L156,66 L196,66 L204,58 L212,74 L220,66 L266,66"
+        android:strokeColor="#2DD4BF"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:fillColor="#94A3B8"
+        android:pathData="M36,116h248v6h-248z" />
+    <path
+        android:fillColor="#64748B"
+        android:pathData="M46,122h6v26h-6z M268,122h6v26h-6z" />
+    <path
+        android:fillColor="#CBD5E1"
+        android:pathData="M57,105h18v3h-18z" />
+    <path
+        android:fillColor="#14B8A6"
+        android:pathData="M53,97 h3 a2,2 0 0 1 2,2 v15 a2,2 0 0 1 -2,2 h-3 a2,2 0 0 1 -2,-2 v-15 a2,2 0 0 1 2,-2 z M76,97 h3 a2,2 0 0 1 2,2 v15 a2,2 0 0 1 -2,2 h-3 a2,2 0 0 1 -2,-2 v-15 a2,2 0 0 1 2,-2 z" />
+    <path
+        android:fillColor="#CBD5E1"
+        android:pathData="M95,105h18v3h-18z" />
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M91,97 h3 a2,2 0 0 1 2,2 v15 a2,2 0 0 1 -2,2 h-3 a2,2 0 0 1 -2,-2 v-15 a2,2 0 0 1 2,-2 z M114,97 h3 a2,2 0 0 1 2,2 v15 a2,2 0 0 1 -2,2 h-3 a2,2 0 0 1 -2,-2 v-15 a2,2 0 0 1 2,-2 z" />
+    <path
+        android:fillColor="#CBD5E1"
+        android:pathData="M133,105h18v3h-18z" />
+    <path
+        android:fillColor="#14B8A6"
+        android:pathData="M129,97 h3 a2,2 0 0 1 2,2 v15 a2,2 0 0 1 -2,2 h-3 a2,2 0 0 1 -2,-2 v-15 a2,2 0 0 1 2,-2 z M152,97 h3 a2,2 0 0 1 2,2 v15 a2,2 0 0 1 -2,2 h-3 a2,2 0 0 1 -2,-2 v-15 a2,2 0 0 1 2,-2 z" />
+    <path
+        android:fillColor="#CBD5E1"
+        android:pathData="M171,105h18v3h-18z" />
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M167,97 h3 a2,2 0 0 1 2,2 v15 a2,2 0 0 1 -2,2 h-3 a2,2 0 0 1 -2,-2 v-15 a2,2 0 0 1 2,-2 z M190,97 h3 a2,2 0 0 1 2,2 v15 a2,2 0 0 1 -2,2 h-3 a2,2 0 0 1 -2,-2 v-15 a2,2 0 0 1 2,-2 z" />
+    <path
+        android:fillColor="#CBD5E1"
+        android:pathData="M209,105h18v3h-18z" />
+    <path
+        android:fillColor="#14B8A6"
+        android:pathData="M205,97 h3 a2,2 0 0 1 2,2 v15 a2,2 0 0 1 -2,2 h-3 a2,2 0 0 1 -2,-2 v-15 a2,2 0 0 1 2,-2 z M228,97 h3 a2,2 0 0 1 2,2 v15 a2,2 0 0 1 -2,2 h-3 a2,2 0 0 1 -2,-2 v-15 a2,2 0 0 1 2,-2 z" />
+    <path
+        android:fillColor="#CBD5E1"
+        android:pathData="M247,105h18v3h-18z" />
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M243,97 h3 a2,2 0 0 1 2,2 v15 a2,2 0 0 1 -2,2 h-3 a2,2 0 0 1 -2,-2 v-15 a2,2 0 0 1 2,-2 z M266,97 h3 a2,2 0 0 1 2,2 v15 a2,2 0 0 1 -2,2 h-3 a2,2 0 0 1 -2,-2 v-15 a2,2 0 0 1 2,-2 z" />
+    <path
+        android:fillColor="#0F766E"
+        android:pathData="M112,146 h96 a4,4 0 0 1 4,4 v2 a4,4 0 0 1 -4,4 h-96 a4,4 0 0 1 -4,-4 v-2 a4,4 0 0 1 4,-4 z" />
+    <path
+        android:fillColor="#64748B"
+        android:pathData="M120,156h6v14h-6z M194,156h6v14h-6z" />
+</vector>
