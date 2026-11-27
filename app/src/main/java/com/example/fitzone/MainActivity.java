@@ -1,6 +1,7 @@
 package com.example.fitzone;
 
 import android.os.Bundle;
+import android.util.Log;
 
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.fragment.app.Fragment;
@@ -9,10 +10,13 @@ import com.google.android.material.badge.BadgeDrawable;
 import com.google.android.material.bottomnavigation.BottomNavigationView;
 
 /**
- * Task 5: the main screen.
- * A bottom navigation bar switches between three fragments.
+ * Task 5 and Task 7: the main screen.
+ * A bottom navigation bar switches between three fragments,
+ * and every lifecycle callback is written to Logcat.
  */
 public class MainActivity extends AppCompatActivity {
+
+    private static final String TAG = "FitZone";
 
     // Holds the member's name, SAP ID and email for the fragments
     private Bundle memberBundle;
@@ -21,6 +25,7 @@ public class MainActivity extends AppCompatActivity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_main);
+        Log.d(TAG, "onCreate: main screen created");
 
         // Data sent by SignInActivity
         String name = getIntent().getStringExtra("name");
@@ -70,5 +75,43 @@ public class MainActivity extends AppCompatActivity {
                 .beginTransaction()
                 .replace(R.id.fragmentContainer, fragment)
                 .commit();
+    }
+
+    // Task 7: lifecycle logging. Filter Logcat by the tag "FitZone" to see these.
+
+    @Override
+    protected void onStart() {
+        super.onStart();
+        Log.d(TAG, "onStart: main screen is visible");
+    }
+
+    @Override
+    protected void onResume() {
+        super.onResume();
+        Log.d(TAG, "onResume: main screen resumed, member can use it");
+    }
+
+    @Override
+    protected void onPause() {
+        super.onPause();
+        Log.d(TAG, "onPause: main screen paused");
+    }
+
+    @Override
+    protected void onStop() {
+        super.onStop();
+        Log.d(TAG, "onStop: main screen is no longer visible");
+    }
+
+    @Override
+    protected void onRestart() {
+        super.onRestart();
+        Log.d(TAG, "onRestart: main screen opened again");
+    }
+
+    @Override
+    protected void onDestroy() {
+        super.onDestroy();
+        Log.d(TAG, "onDestroy: main screen destroyed");
     }
 }
